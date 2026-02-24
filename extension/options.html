@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ShiYi Options</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <h1>ShiYi Options</h1>
+      <p class="hint">Archive 模式：每次访问都会尝试写入本地 daemon（失败会进入小队列重试）。</p>
+
+      <label>
+        <span>Enabled</span>
+        <input id="enabled" type="checkbox" />
+      </label>
+
+      <label>
+        <span>Capture on Scroll</span>
+        <input id="captureOnScroll" type="checkbox" />
+      </label>
+
+      <label>
+        <span>Daemon URL</span>
+        <input id="daemonUrl" type="text" placeholder="http://127.0.0.1:17333" />
+      </label>
+
+      <label>
+        <span>Token</span>
+        <input id="token" type="password" placeholder="server.token in ~/.config/shiyi/config.toml" />
+      </label>
+
+      <div class="row">
+        <button id="save">Save</button>
+        <button id="flush" class="secondary">Flush Queue</button>
+      </div>
+
+      <pre id="status" class="status"></pre>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>
